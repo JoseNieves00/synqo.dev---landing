@@ -51,15 +51,22 @@ article p, .steps p, .faq p { color: var(--steel); }
 
 /* Sync loop */
 .loop { position: relative; width: min(27rem, 100%); aspect-ratio: 1; margin-inline: auto; }
-.loop svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.loop > svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.track { stroke: var(--line); stroke-width: 1.5; }
 .orbit { transform-origin: 200px 200px; animation: orbit 9s linear infinite; }
 @keyframes orbit { to { transform: rotate(360deg); } }
-.loop-mark { position: absolute; inset: 0; margin: auto; width: 28%; height: auto; }
-.loop li { position: absolute; padding: 0.35rem 0.8rem; border-radius: 999px; background: var(--slate); border: 1px solid var(--line); font-size: 0.85rem; font-weight: 600; white-space: nowrap; }
-.loop li:nth-child(1) { top: 8%; left: 50%; transform: translateX(-50%); }
-.loop li:nth-child(2) { top: 50%; right: 0; transform: translateY(-50%); }
-.loop li:nth-child(3) { bottom: 8%; left: 50%; transform: translateX(-50%); }
-.loop li:nth-child(4) { top: 50%; left: 0; transform: translateY(-50%); }
+.trail { stroke: var(--cyan); stroke-width: 2.5; opacity: 0.7; }
+.head { fill: var(--cyan); }
+.loop-mark { position: absolute; inset: 0; margin: auto; width: 22%; height: auto; }
+/* Cada nodo queda centrado sobre el anillo (radio = 33 % del lienzo) */
+.loop li { position: absolute; width: 0; display: flex; flex-direction: column; align-items: center; }
+.loop li:nth-child(1) { top: 17%; left: 50%; }
+.loop li:nth-child(2) { top: 50%; left: 83%; }
+.loop li:nth-child(3) { top: 83%; left: 50%; }
+.loop li:nth-child(4) { top: 50%; left: 17%; }
+.node { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; margin-top: -1.375rem; border-radius: 50%; background: var(--obsidian); border: 1px solid var(--line); }
+.node svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: var(--steel); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.tag { margin-top: 0.4rem; padding: 0 0.4rem; background: var(--obsidian); color: var(--steel); font-size: 0.8rem; white-space: nowrap; }
 
 .products { display: grid; margin-block: 3rem 2.5rem; border-block: 1px solid var(--line); }
 .products article { padding-block: 2.5rem; }
@@ -123,16 +130,19 @@ input[type='radio'] { accent-color: var(--cobalt); }
 .foot nav { display: flex; flex-wrap: wrap; gap: 1.5rem; }
 
 /* El punto recorre el ciclo (9s): cada etapa y su frase se encienden a su paso */
-.captions { display: grid; text-align: center; min-height: 3.5rem; margin-top: 0.5rem; color: #cbd5e1; }
-.captions li { grid-area: 1 / 1; opacity: 0; }
-.loop li { animation: stage 9s infinite; }
-.captions li { animation: caption 9s infinite; }
-.loop li:nth-child(1), .captions li:nth-child(1) { animation-delay: -1.125s; }
-.loop li:nth-child(2), .captions li:nth-child(2) { animation-delay: -7.875s; }
-.loop li:nth-child(3), .captions li:nth-child(3) { animation-delay: -5.625s; }
-.loop li:nth-child(4), .captions li:nth-child(4) { animation-delay: -3.375s; }
-@keyframes stage { 0%, 24.9% { background: var(--cobalt); border-color: var(--cyan); } 25%, 100% { background: var(--slate); border-color: var(--line); } }
-@keyframes caption { 0%, 24.9% { opacity: 1; } 25%, 100% { opacity: 0; } }
+.captions { display: grid; justify-items: center; margin-top: 1rem; min-height: 3.5rem; text-align: center; color: var(--steel); }
+.captions span { display: inline-block; padding: 0.7rem 1.1rem; border-radius: 1.1rem 1.1rem 1.1rem 0.25rem; background: var(--slate); border: 1px solid var(--line); color: var(--chalk); text-align: left; }
+.captions li { grid-area: 1 / 1; opacity: 0; animation: caption 9s infinite; }
+.loop li:nth-child(1), .captions li:nth-child(1) { --d: 0s; }
+.loop li:nth-child(2), .captions li:nth-child(2) { --d: -6.75s; }
+.loop li:nth-child(3), .captions li:nth-child(3) { --d: -4.5s; }
+.loop li:nth-child(4), .captions li:nth-child(4) { --d: -2.25s; }
+.node { animation: stage 9s var(--d) infinite; }
+.node svg { animation: stage-icon 9s var(--d) infinite; }
+.captions li { animation-delay: var(--d); }
+@keyframes stage { 0%, 24.9% { background: var(--cobalt); border-color: var(--cobalt); } 25%, 100% { background: var(--obsidian); border-color: var(--line); } }
+@keyframes stage-icon { 0%, 24.9% { stroke: #fff; } 25%, 100% { stroke: var(--steel); } }
+@keyframes caption { 0% { opacity: 0; transform: translateY(8px); } 2%, 23% { opacity: 1; transform: none; } 25%, 100% { opacity: 0; } }
 
 /* Botones */
 .btn { white-space: nowrap; text-align: center; }

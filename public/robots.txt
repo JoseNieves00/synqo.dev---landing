@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://synqo.dev/sitemap.xml
+Sitemap: https://www.synqo.dev/sitemap.xml
 

@@ -7,6 +7,7 @@ const { brand, nav } = site;
     <div>
       <img src={brand.logo} alt="Synqo" loading="lazy" />
       <p>{brand.tagline}</p>
+      <p>Valledupar, Cesar, Colombia</p>
     </div>
     <nav aria-label="Pie de página">{nav.map((l) => <a href={l.href}>{l.label}</a>)}</nav>
     <p>© {new Date().getFullYear()} Synqo</p>

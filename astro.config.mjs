@@ -3,6 +3,6 @@ import tailwind from '@astrojs/tailwind';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://synqo.dev',
+  site: 'https://www.synqo.dev',
   integrations: [tailwind()]
 });

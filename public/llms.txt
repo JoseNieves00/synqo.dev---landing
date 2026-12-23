@@ -1,0 +1,14 @@
+# Synqo
+
+> Synqo es una empresa de Valledupar (Cesar, Colombia) que ayuda a negocios a vender con páginas web y un CRM que atiende WhatsApp con inteligencia artificial. Lema en Instagram: "Hacemos crecer tu negocio".
+
+## Qué ofrece
+- Synqo Web: páginas web a medida con dominio, hosting y certificado de seguridad. Entrega en 10 a 15 días hábiles, sin permanencia.
+- Synqo CRM: asistente de IA para WhatsApp (API oficial de WhatsApp Business), bandeja compartida y lista de clientes por etapa. Permanencia mínima de 6 meses.
+
+## Quién está detrás
+Jose Nieves, CEO y desarrollador principal. https://github.com/JoseNieves00
+
+## Contacto
+- Web: https://www.synqo.dev/
+- WhatsApp: https://wa.me/573122272728

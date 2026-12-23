@@ -1,17 +1,17 @@
 ---
 import site from '../data/siteContent.json';
-const { faq } = site;
+const { title = site.faq.title, items = site.faq.items } = Astro.props;
 const faqLd = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
-  mainEntity: faq.items.map((i) => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })),
+  mainEntity: items.map((i) => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })),
 };
 ---
 <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
 <section id="preguntas" class="section wrap split">
-  <h2>{faq.title}</h2>
+  <h2>{title}</h2>
   <div class="faq">
-    {faq.items.map((i) => (
+    {items.map((i) => (
       <details><summary>{i.q}</summary><p>{i.a}</p></details>
     ))}
   </div>

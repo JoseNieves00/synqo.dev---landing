@@ -1,0 +1,15 @@
+<script>
+  // Alterna la comparación sola mientras está a la vista; un clic reinicia la espera
+  const box = document.querySelector('.compare');
+  const views = [...document.querySelectorAll<HTMLInputElement>('input[name="vista"]')];
+  if (box && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let timer: number | undefined;
+    let visible = false;
+    const restart = () => {
+      clearInterval(timer);
+      if (visible) timer = window.setInterval(() => { views.find((v) => !v.checked)!.checked = true; }, 4500);
+    };
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; restart(); }, { threshold: 0.35 }).observe(box);
+    views.forEach((v) => v.addEventListener('change', restart));
+  }
+</script>

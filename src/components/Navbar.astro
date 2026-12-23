@@ -4,9 +4,9 @@ const { brand, nav, cta } = site;
 ---
 <header class="top">
   <div class="wrap top-in">
-    <a href="#inicio" class="logo"><img src={brand.logo} alt="Synqo, ir al inicio" /></a>
+    <a href="/" class="logo"><img src={brand.logo} alt="Synqo, ir al inicio" /></a>
     <nav class="top-nav" aria-label="Principal">
-      {nav.map((l) => <a href={l.href}>{l.label}</a>)}
+      {nav.map((l) => <a href={`/${l.href}`}>{l.label}</a>)}
     </nav>
     <a class="btn btn-small btn-pulse top-cta" href="#contacto">{cta}</a>
   </div>

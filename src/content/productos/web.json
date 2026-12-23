@@ -10,5 +10,6 @@
   "orden": 1,
   "publicado": true,
   "situacion": "Tienes redes, pero no una página propia",
-  "ilustracion": "web"
+  "ilustracion": "web",
+  "pagina": "/paginas-web-valledupar"
 }

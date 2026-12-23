@@ -8,6 +8,7 @@ const productos = defineCollection({
     situacion: z.string().optional(), // el problema que resuelve, en palabras del cliente
     ilustracion: z.enum(['web', 'chat']).optional(), // animación de la tarjeta
     imagen: z.string().optional(), // o una imagen en public/
+    pagina: z.string().optional(), // ruta de su página de servicio
     incluye: z.array(z.string()).default([]),
     precioDesde: z.string().optional(), // ej. "$670.000 COP". Vacío = no se muestra
     orden: z.number().default(99),

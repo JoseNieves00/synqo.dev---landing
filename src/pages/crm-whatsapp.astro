@@ -1,0 +1,81 @@
+---
+import { getEntry } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import CrmStory from '../components/CrmStory.astro';
+import Mockup from '../components/Mockup.astro';
+import Faq from '../components/Faq.astro';
+import ContactForm from '../components/ContactForm.astro';
+import Footer from '../components/Footer.astro';
+import site from '../data/siteContent.json';
+
+// Respuesta, seguimiento, citas, bandeja, API oficial, plazo
+const icons = [
+  'M4 5h16v11H9l-5 4zM8 9h8M8 12h5',
+  'M20 12a8 8 0 1 1-2.500-5.800M20 3v4h-4',
+  'M4 6h16v14H4zM4 10h16M8 3v5M16 3v5M9 15l2 2 4-4',
+  'M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20a6 6 0 0 1 12 0M16 5a3 3 0 0 1 0 6M17 14a6 6 0 0 1 4 6',
+  'M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5',
+  'M13 2L4 14h7l-1 8 9-12h-7z',
+];
+const crm = (await getEntry('productos', 'crm'))!.data;
+const title = 'CRM para WhatsApp con inteligencia artificial | Synqo';
+const description = 'Un asistente de IA atiende tu WhatsApp con la información de tu negocio y tu equipo ve cada cliente y en qué etapa va. Somos Tech Provider de Meta.';
+const canonical = 'https://www.synqo.dev/crm-whatsapp';
+
+const faq = [
+  { q: '¿Puedo responder yo cuando quiera?', a: 'Sí. Tú o tu equipo pueden tomar una conversación y el asistente deja de responder en ese chat.' },
+  { q: '¿Necesito una línea nueva?', a: 'Necesitas un Facebook Business Manager verificado y una línea nueva o desvinculada de la app móvil de WhatsApp. Meta cobra sus conversaciones aparte, directamente a tu tarjeta.' },
+  { q: '¿Qué pasa si se agota la capacidad de IA del mes?', a: 'El asistente sigue atendiendo y el excedente se te cobra el mes siguiente, hasta un tope. Si se alcanza, el chat pasa a una persona de tu equipo.' },
+  { q: '¿Hay permanencia?', a: 'Sí. Los planes de CRM tienen un mínimo de 6 meses. Para cancelar un servicio mensual se avisa por escrito con 30 días.' },
+  { q: '¿Puedo contratar solo el CRM?', a: 'Sí, aunque ya tengas página. El CRM se puede contratar por separado.' },
+];
+
+const service = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'CRM para WhatsApp',
+  serviceType: 'CRM para WhatsApp',
+  description,
+  url: canonical,
+  areaServed: { '@type': 'Country', name: 'Colombia' },
+  provider: { '@id': 'https://www.synqo.dev/#organization' },
+};
+---
+
+<Layout title={title} description={description} canonical={canonical}>
+  <script type="application/ld+json" set:html={JSON.stringify(service)} />
+  <Navbar />
+  <main>
+    <section class="hero wrap">
+      <div>
+        <h1>CRM para WhatsApp con inteligencia artificial</h1>
+        <p class="lead">Que cada mensaje tenga respuesta.</p>
+        <p class="provider">Somos Tech Provider de Meta para WhatsApp Business.</p>
+        <div class="actions">
+          <a class="btn btn-big btn-pulse" href="#contacto">{site.cta}</a>
+          <a class="link" href="#incluye">Ver qué incluye</a>
+        </div>
+      </div>
+      <Mockup tipo="chat" />
+    </section>
+
+    <CrmStory />
+
+    <section id="incluye" class="section wrap">
+      <h2>Qué incluye Synqo CRM</h2>
+      <ul class="tiles">
+        {crm.incluye.map((texto, i) => (
+          <li style={`--i:${i}`}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d={icons[i % icons.length]} /></svg>
+            <p>{texto}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <Faq title="Preguntas sobre el CRM" items={faq} />
+    <ContactForm preset={crm.nombre} />
+  </main>
+  <Footer />
+</Layout>

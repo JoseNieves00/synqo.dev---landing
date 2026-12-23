@@ -1,491 +1,141 @@
 {
   "meta": {
-    "title": "synqo.dev | Estudio de Ingeniería Web & Software CRM con IA",
-    "description": "Desarrollo web de alto rendimiento potenciado con IA: convertimos visitantes en clientes mientras tú te enfocas en operar tu negocio.",
+    "title": "Synqo | Páginas web y CRM para que tu negocio venda",
+    "description": "Synqo ayuda a empresas a vender: páginas web que generan confianza y un CRM que hace sencilla la atención por WhatsApp.",
     "ogImage": "/og-image.png",
     "canonical": "https://synqo.dev/"
   },
   "brand": {
     "name": "Synqo",
-    "domain": "synqo.dev",
-    "logo": "/branding/logo-512w.png",
-    "logoWebp": "/branding/logo.webp",
-    "isotipo": "/branding/isotipo-256w.png",
-    "isotipoWebp": "/branding/isotipo.webp",
-    "alt": "synqo.dev - Estudio de Ingeniería Web & Software CRM con IA"
+    "logo": "/branding/logo.webp",
+    "isotipo": "/branding/isotipo.webp",
+    "tagline": "Syncing code, traffic and sales."
   },
-  "nav": {
-    "brand": {
-      "name": "synqo.dev",
-      "prefix": "syn",
-      "accent": "q",
-      "suffix": "o.dev",
-      "logo": "/branding/logo-512w.png",
-      "logoWebp": "/branding/logo.webp",
-      "isotipo": "/branding/isotipo-256w.png",
-      "isotipoWebp": "/branding/isotipo.webp"
+  "nav": [
+    {
+      "label": "Qué es Synqo",
+      "href": "#synqo"
     },
-    "links": [
-      { "label": "La Empresa", "href": "#empresa" },
-      { "label": "Cómo funciona", "href": "#como-funciona" },
-      { "label": "Soluciones", "href": "#servicios" },
-      { "label": "FAQ", "href": "#faq" }
-    ],
-    "statusBadge": "STATUS: 24/7 ACTIVE",
-    "cta": {
-      "label": "Agendar Diagnóstico",
-      "href": "#diagnostico"
+    {
+      "label": "Qué hacemos",
+      "href": "#hacemos"
+    },
+    {
+      "label": "Quién está detrás",
+      "href": "#detras"
+    },
+    {
+      "label": "Preguntas",
+      "href": "#preguntas"
     }
-  },
+  ],
+  "cta": "Agendar reunión",
   "hero": {
-    "eyebrow": "ESTUDIO DE INGENIERÍA DE SOFTWARE & SISTEMAS CON IA",
-    "h1Prefix": "Tu mejor vendedor",
-    "h1Highlight": "opera en la web 24/7.",
-    "subtitle": "En Synqo diseñamos páginas web de ultra-alto rendimiento e implementamos sistemas CRM con agentes de Inteligencia Artificial. Sincronizamos código, tráfico y ventas mientras tú te enfocas en operar tu negocio.",
-    "primaryCta": {
-      "label": "Iniciar diagnóstico técnico",
-      "href": "#diagnostico"
-    },
-    "secondaryCta": {
-      "label": "Conocer la empresa",
-      "href": "#empresa"
-    },
-    "performanceBadge": [
-      { "icon": "🎯", "text": "Arquitectura Zero-Friction" },
-      { "icon": "🤖", "text": "Agente IA Nativo 24/7" },
-      { "icon": "📊", "text": "CRM & WhatsApp Oficial" }
+    "title": "Que te conozcan, confíen en ti y te compren.",
+    "text": "Páginas web que generan confianza y un CRM que atiende tu WhatsApp.",
+    "secondary": "Ver qué hacemos",
+    "cycle": [
+      "Te conocen",
+      "Te escriben",
+      "Los atiendes",
+      "Te compran"
+    ],
+    "captions": [
+      "Alguien encuentra tu página.",
+      "«Hola, ¿tienen cita el jueves?»",
+      "El asistente responde y lo guarda en tus clientes.",
+      "Tu equipo cierra la venta."
     ]
   },
   "about": {
-    "eyebrow": "FILOSOFÍA DE INGENIERÍA · CONFIANZA & RIGOR",
-    "title": "Construimos activos digitales con rigor de ingeniería de software.",
-    "subtitle": "Synqo nace del concepto de sincronía (Sync): la armonización entre arquitectura web de alto rendimiento, sistemas de conversión y atención automatizada en milisegundos para empresas que valoran la estabilidad y los resultados.",
-    "pillars": [
-      {
-        "tag": "ARQUITECTURA",
-        "title": "Código Limpio, Cero Plantillas",
-        "desc": "No utilizamos constructores visuales pesados ni plantillas de terceros. Construimos en Astro y Tailwind para lograr velocidad extrema y Core Web Vitals en 100/100.",
-        "guarantee": "Carga ultra rápida <0.8s verificable"
-      },
-      {
-        "tag": "INTELIGENCIA",
-        "title": "IA Pragmática y Contextual",
-        "desc": "Desarrollamos asistentes conversacionales entrenados estrictamente con tus manuales de venta, catálogos y políticas, resolviendo dudas con fluidez humana sin inventar datos.",
-        "guarantee": "Respuestas instantáneas en <200ms"
-      },
-      {
-        "tag": "TRANSPARENCIA",
-        "title": "Propiedad Total de tus Activos",
-        "desc": "Tu dominio, código fuente, contenidos, base de datos y línea telefónica te pertenecen exclusivamente a ti. Cero cláusulas opacas ni dependencias forzosas.",
-        "guarantee": "100% control en manos de tu empresa"
-      },
-      {
-        "tag": "ESTABILIDAD",
-        "title": "Infraestructura & Meta Oficial",
-        "desc": "Conexión a través de la API oficial de WhatsApp Business (WABA) y despliegues en servidores distribuidos globalmente con CDN Vercel y monitoreo preventivo.",
-        "guarantee": "99.9% Uptime y soporte prioritario"
-      }
-    ],
-    "stats": [
-      { "value": "100%", "label": "Propiedad del Cliente", "desc": "Dominio, base de datos y código" },
-      { "value": "WABA", "label": "API Oficial Meta", "desc": "Línea institucional sin riesgo de baneo" },
-      { "value": "24/7", "label": "Disponibilidad Activa", "desc": "Atención comercial continua" }
+    "title": "Synqo viene de sincronía.",
+    "paragraphs": [
+      "Vender hoy pide más que tener redes sociales: un lugar propio donde te encuentren y una forma ordenada de responder a quien pregunta.",
+      "Creamos Synqo para que los negocios que quieren vender le saquen ventaja a la tecnología, sin volverse expertos en ella."
     ]
   },
-  "comparison": {
-    "eyebrow": "EL ESTÁNDAR DEL MERCADO VS. SYNQO",
-    "title": "El caos comercial tradicional quedó en el pasado.",
-    "subtitle": "La mayoría de empresas pierden prospectos por páginas lentas y chats de WhatsApp desordenados sin seguimiento.",
-    "traditionalHeader": "El Modelo Tradicional",
-    "synqoHeader": "El Estándar Synqo",
-    "points": [
-      {
-        "traditional": {
-          "title": "Plantillas lentas y formularios olvidados",
-          "desc": "Sitios pesados que tardan más de 3 segundos en cargar y prospectos que esperan horas o días por una respuesta."
-        },
-        "synqo": {
-          "title": "Código limpio y optimizado (<0.8s)",
-          "desc": "Carga instantánea en cualquier red o dispositivo móvil con Core Web Vitals en 100/100 y ruta directa a la acción."
-        }
-      },
-      {
-        "traditional": {
-          "title": "Páginas folleto estáticas",
-          "desc": "Llenas de texto que nadie lee, sin una ruta clara hacia la acción ni psicología de conversión."
-        },
-        "synqo": {
-          "title": "Arquitectura Zero-Friction",
-          "desc": "Estructura diseñada psicológicamente para guiar al visitante directo a cotizar o agendar."
-        }
-      },
-      {
-        "traditional": {
-          "title": "WhatsApp disperso en teléfonos personales",
-          "desc": "Leads repartidos en chats sin control, demoras en atención manual y pérdida de trazabilidad comercial."
-        },
-        "synqo": {
-          "title": "Agente IA 24/7 + CRM Centralizado",
-          "desc": "Atención en milisegundos con línea oficial WABA, calificación algorítmica y embudo Kanban para tu equipo."
-        }
-      }
-    ]
+  "services": {
+    "title": "Dos piezas que funcionan sincronizadas",
+    "text": "La web atrae y genera confianza. El CRM atiende y ordena las ventas. Puedes empezar por una o tener las dos conectadas.",
+    "button": "Quiero"
   },
-  "demo": {
-    "eyebrow": "DEMOSTRACIÓN TÉCNICA · SHOW, DON'T TELL",
-    "title": "Así opera tu sistema de conversión continuo.",
-    "subtitle": "Un flujo perfectamente sincronizado desde el primer clic en la web hasta la gestión comercial en el CRM.",
+  "process": {
+    "title": "Cómo trabajamos",
     "steps": [
       {
-        "id": "impacto",
-        "step": "01",
-        "title": "El Impacto Web (0.8s)",
-        "badge": "INFRAESTRUCTURA",
-        "copy": "El usuario hace clic en tu anuncio o enlace y la landing page entra sin esperas. Cero rebote técnico.",
-        "details": "Optimizamos el LCP al extremo con servidores en red distribuida (CDN Vercel) y código limpio sin dependencias pesadas.",
-        "metricValue": "<0.8s load time",
-        "metricLabel": "Tiempo de carga LCP",
-        "previewType": "speed"
+        "title": "Reunión",
+        "text": "Entendemos tu negocio, cómo vendes hoy y qué te está frenando.",
+        "icon": "M4 5h16v11H9l-5 4z"
       },
       {
-        "id": "conversacion",
-        "step": "02",
-        "title": "La Conversación IA (0.2s)",
-        "badge": "AGENTE INTELIGENTE",
-        "copy": "Tu agente entrenado responde al instante, resuelve dudas específicas con la información de tu negocio y supera objeciones.",
-        "details": "Modelos LLM con memoria contextual entrenados con tus manuales de ventas, preguntas frecuentes y catálogos.",
-        "chat": {
-          "userQuery": "¿Tienen disponibilidad este jueves y qué precio tiene la consulta?",
-          "agentResponse": "¡Hola! Sí, este jueves tenemos cupo a las 11:00 AM y 4:30 PM. La sesión de diagnóstico especializado incluye auditoría completa. ¿Te aparto el cupo de las 11:00 AM?",
-          "responseTime": "0.2s de respuesta"
-        },
-        "previewType": "chat"
+        "title": "Propuesta",
+        "text": "Recibes alcance, plazos y precio. Se inicia con el 50 % de anticipo.",
+        "icon": "M6 3h9l4 4v14H6zM9 12h7M9 16h7"
       },
       {
-        "id": "cierre",
-        "step": "03",
-        "title": "El Control en el CRM",
-        "badge": "GESTIÓN KANBAN",
-        "copy": "El prospecto queda categorizado en tu tablero CRM con todo el historial. Tu equipo retoma con un solo clic.",
-        "details": "Línea oficial de WhatsApp conectada a un entorno colaborativo donde tus asesores pueden continuar y cerrar la venta.",
-        "notification": {
-          "title": "Lead calificado en etapa 'Listo para Cierre'",
-          "channel": "Software CRM Synqo · WhatsApp WABA",
-          "contact": "Carlos Mendoza — Clínica Estética Élite",
-          "meeting": "Consulta solicitada · Asignado a Asesor Senior",
-          "status": "Lead calificado automáticamente"
-        },
-        "previewType": "booking"
+        "title": "Construcción",
+        "text": "Diseñamos y desarrollamos con tus textos, imágenes y accesos.",
+        "icon": "M8 7l-5 5 5 5M16 7l5 5-5 5"
+      },
+      {
+        "title": "Publicación",
+        "text": "Pagas el 50 % restante, publicamos y seguimos con el mantenimiento mensual.",
+        "icon": "M12 20V5M6 11l6-6 6 6"
       }
     ]
   },
-  "servicesCatalog": {
-    "eyebrow": "CAPACIDADES TÉCNICAS & SOLUCIONES",
-    "title": "Lo que construimos para potenciar tu empresa.",
-    "subtitle": "Desarrollamos soluciones a medida diseñadas para generar confianza institucional, estabilidad técnica y conversión comercial continua.",
-    "categories": [
-      {
-        "id": "combos",
-        "label": "Synqo Core (Sistema Integral)",
-        "badge": "RECOMENDADO",
-        "tagline": "La solución completa: Landing de conversión ultra rápida + Agente de IA activo + Integración con CRM, WhatsApp y calendarios."
-      },
-      {
-        "id": "crm",
-        "label": "Synqo AI Agents & CRM",
-        "badge": "HIGH TICKET",
-        "tagline": "Asistentes conversacionales inteligentes entrenados con el contexto del cliente para calificar prospectos, resolver dudas y agendar citas en tiempo real."
-      },
-      {
-        "id": "web",
-        "label": "Synqo Web / Landings",
-        "badge": "CÓDIGO LIMPIO",
-        "tagline": "Interfaces UI/UX a medida, desarrollo de alta velocidad en código limpio, arquitectura de persuasión y optimización técnica orientada a resultados."
-      },
-      {
-        "id": "addons",
-        "label": "Módulos & Escalabilidad",
-        "badge": "FLEXIBLE",
-        "tagline": "Amplía usuarios, capacidad de procesamiento de IA e integraciones a medida según el crecimiento de tu operación."
-      }
-    ],
-    "combos": [
-      {
-        "name": "Combo Starter",
-        "level": "INICIO RÁPIDO",
-        "target": "Para profesionales independientes y negocios que buscan profesionalizar su captación digital.",
-        "featured": false,
-        "features": [
-          "Landing Page de ultra velocidad en Astro / Tailwind",
-          "Dominio incluido por 1 año y certificado SSL",
-          "Hosting CDN en red distribuida de alta disponibilidad",
-          "Software CRM con acceso para 2 usuarios / asientos",
-          "Agente de IA entrenado para atención básica 24/7",
-          "Conexión con WhatsApp Business API oficial (WABA)",
-          "Tablero Kanban para seguimiento de leads",
-          "Entrega en fases: Web primero, luego integración de IA"
-        ],
-        "cta": "Consultar Plan Starter"
-      },
-      {
-        "name": "Combo Pro Growth",
-        "level": "MÁS POPULAR / MÁXIMO ROI",
-        "target": "Para empresas en crecimiento con equipo comercial activo que invierten en pauta y tráfico.",
-        "featured": true,
-        "features": [
-          "Landing Page de alto rendimiento optimizada para pauta directa",
-          "Dominio, hosting distribuido, SSL y Core Web Vitals 100/100",
-          "Software CRM con acceso para 5 usuarios / asientos",
-          "Agente de IA avanzado con alta capacidad de atención (5x contexto)",
-          "Entrenamiento profundo con manuales, objeciones y catálogos",
-          "Tablero Kanban multiusuario con asignación automática de leads",
-          "Reportes de rendimiento comercial y métricas de conversación",
-          "Soporte prioritario y puesta en marcha guiada"
-        ],
-        "cta": "Consultar Combo Pro Growth"
-      },
-      {
-        "name": "Combo Enterprise",
-        "level": "MÁXIMA CAPACIDAD",
-        "target": "Para compañías consolidadas con alto volumen de prospectos y requerimientos avanzados.",
-        "featured": false,
-        "features": [
-          "Arquitectura web a medida para alta demanda y conversión",
-          "Dominio, hosting dedicado y optimización de carga extrema",
-          "Software CRM con acceso para 12 usuarios / asientos",
-          "Agente de IA Enterprise con máxima capacidad de tokens y contexto",
-          "Flujos conversacionales complejos y calificación algorítmica",
-          "Integración con webhooks, ERPs o bases de datos externas",
-          "Onboarding personalizado para tu equipo comercial",
-          "SLA garantizado y soporte técnico preferencial"
-        ],
-        "cta": "Consultar Combo Enterprise"
-      }
-    ],
-    "crmPlans": [
-      {
-        "name": "CRM Starter",
-        "level": "EQUIPO INICIAL",
-        "target": "Para negocios que ya tienen página web o canales digitales y quieren ordenar sus ventas.",
-        "featured": false,
-        "features": [
-          "2 Asientos de usuario para gestión comercial",
-          "Agente conversacional IA con memoria de negocio",
-          "Capacidad base de tokens para atención continua",
-          "Línea oficial de WhatsApp Business API (WABA)",
-          "Bandeja compartida y tablero Kanban de prospectos",
-          "Transición fluida a humano cuando se supera el límite de IA",
-          "Implementación técnica en 7 a 12 días hábiles"
-        ],
-        "cta": "Cotizar CRM Starter"
-      },
-      {
-        "name": "CRM Pro Growth",
-        "level": "RECOMENDADO HIGH TICKET",
-        "target": "El motor comercial de alto impacto para equipos de ventas que cierran prospectos a diario.",
-        "featured": true,
-        "features": [
-          "5 Asientos de usuario para equipo comercial",
-          "Agente IA entrenado a fondo con base de conocimiento completa",
-          "5x Capacidad de tokens de IA para alto tráfico mensual",
-          "Línea oficial de WhatsApp Business API (WABA)",
-          "Filtro inteligente: descalifica prospectos no viables automáticamente",
-          "Supervisión en tiempo real de conversaciones activas",
-          "Mantenimiento y soporte preventivo continuo",
-          "Implementación en 7 a 12 días hábiles"
-        ],
-        "cta": "Cotizar CRM Pro Growth"
-      },
-      {
-        "name": "CRM Enterprise",
-        "level": "ALTA OPERACIÓN",
-        "target": "Para organizaciones comerciales consolidadas con múltiples asesores y alto flujo de leads.",
-        "featured": false,
-        "features": [
-          "12 Asientos de usuario para múltiples departamentos",
-          "Agente IA con capacidad Enterprise (15x capacidad base de tokens)",
-          "Entrenamiento continuo con nuevos productos y políticas",
-          "Manejo de múltiples líneas o departamentos",
-          "Conexión con sistemas externos, Google Calendar o Webhooks",
-          "Tablero analítico avanzado de rendimiento por asesor",
-          "Implementación integral en ~20 días hábiles"
-        ],
-        "cta": "Cotizar CRM Enterprise"
-      }
-    ],
-    "webServices": [
-      {
-        "name": "Landing Page a Medida",
-        "level": "ALTO RENDIMIENTO",
-        "target": "Diseñada específicamente para campañas de pauta (Google / Meta Ads) con el objetivo de convertir clics en contactos.",
-        "featured": false,
-        "features": [
-          "Diseño UI/UX en Figma a medida con 2 rondas de revisión",
-          "Desarrollo en código limpio (Astro + Tailwind)",
-          "Velocidad de carga en menos de 0.8s (Core Web Vitals 100/100)",
-          "Dominio incluido por 1 año y certificado de seguridad SSL",
-          "Hosting CDN distribuido de ultra velocidad en Vercel",
-          "Mantenimiento técnico preventivo mensual",
-          "Entrega en ~10 a 15 días hábiles sin permanencia forzosa"
-        ],
-        "cta": "Cotizar Landing Page"
-      },
-      {
-        "name": "Desarrollo Web Corporativo",
-        "level": "ESTRUCTURA COMPLETA",
-        "target": "Para empresas que necesitan presentar múltiples servicios, portafolio y autoridad de marca con arquitectura modular.",
-        "featured": true,
-        "features": [
-          "Arquitectura de información completa y diseño responsivo premium",
-          "Estructura modular con páginas de servicios y secciones detalladas",
-          "Optimización SEO técnico on-page para indexación rápida",
-          "Gestión de contenidos sencilla mediante archivos estructurados",
-          "Hosting en CDN global con tiempos de respuesta mínimos",
-          "Integración con formularios de contacto y botones de WhatsApp",
-          "Soporte y actualizaciones técnicas preventivas"
-        ],
-        "cta": "Cotizar Web Corporativa"
-      }
-    ],
-    "addons": [
-      {
-        "name": "Asientos / Usuarios Adicionales",
-        "badge": "EQUIPO",
-        "description": "Agrega más asesores comerciales a tu CRM a medida que crece tu fuerza de ventas.",
-        "detail": "Acceso individual, métricas por asesor y gestión colaborativa en el tablero Kanban."
-      },
-      {
-        "name": "Bolsas de Expansión de Tokens IA",
-        "badge": "IA CONSUMO",
-        "description": "Amplía la capacidad de procesamiento de tu Agente IA durante temporadas altas o campañas masivas de pauta.",
-        "detail": "Garantiza que la IA nunca se pause por alta demanda de mensajes."
-      },
-      {
-        "name": "Integraciones a Medida",
-        "badge": "CONECTIVIDAD",
-        "description": "Conecta el CRM y tus formularios con tus herramientas existentes (Google Sheets, Cal.com, ERPs o Make/Zapier).",
-        "detail": "Desarrollo de webhooks y sincronización personalizada de datos."
-      },
-      {
-        "name": "Beneficio Anual de Continuidad",
-        "badge": "FIDELIDAD",
-        "description": "Accede a condiciones preferenciales y meses de cortesía al unificar tu servicio bajo facturación anual.",
-        "detail": "Alineación simplificada de pagos y máxima estabilidad operativa."
-      }
-    ]
+  "founder": {
+    "title": "Quién está detrás",
+    "name": "Jose Nieves",
+    "role": "CEO y desarrollador principal",
+    "photo": "/jose-nieves.jpg",
+    "text": "Jose Nieves es nuestro CEO, desarrollador web que busca hacer que los negocios crezcan de la mano de las nuevas tecnologías y saquen ventaja de ellas. Hablas directamente con quien diseña y programa tu proyecto.",
+    "location": "Valledupar, Cesar",
+    "github": "https://github.com/JoseNieves00"
   },
-  "niches": {
-    "eyebrow": "PÚBLICO OBJETIVO & MERCADO CLAVE",
-    "title": "Diseñado para industrias donde el tiempo de respuesta define la venta.",
-    "subtitle": "Si tu cliente necesita asesoría o respuestas rápidas para decidir su compra, nuestra tecnología multiplica tus conversiones.",
-    "items": [
-      {
-        "industry": "Salud & Citas",
-        "examples": "Clínicas estéticas, dentales y médicos especialistas",
-        "action": "Calificación previa y agendamiento 24/7",
-        "metric": "85% menos inasistencias",
-        "icon": "heart"
-      },
-      {
-        "industry": "Servicios Profesionales",
-        "examples": "Abogados, asesores, bienes raíces y finanzas",
-        "action": "Calificación de prospectos de ticket alto",
-        "metric": "Filtro 100% automático",
-        "icon": "briefcase"
-      },
-      {
-        "industry": "Comercio Consultivo",
-        "examples": "Marcas con asesoría previa requerida antes de venta",
-        "action": "Resolución de objeciones y cierre",
-        "metric": "+3.4x tasa de conversión",
-        "icon": "shopping"
-      },
-      {
-        "industry": "Servicios Técnicos & Locales",
-        "examples": "Instalaciones, remodelaciones, arquitectura y eventos",
-        "action": "Cotizaciones rápidas y filtrado en CRM",
-        "metric": "Respuesta en < 1 segundo",
-        "icon": "wrench"
-      }
-    ]
+  "projects": {
+    "title": "Lo que hemos construido"
   },
   "faq": {
-    "eyebrow": "RESOLVIENDO DUDAS",
-    "title": "Preguntas Frecuentes",
-    "subtitle": "Todo lo que necesitas saber sobre nuestra arquitectura técnica, el CRM con IA y las modalidades de trabajo.",
+    "title": "Preguntas frecuentes",
     "items": [
       {
-        "q": "¿Por qué es mejor Synqo Core (Sistema Integral) que contratar una web por un lado y un CRM por otro?",
-        "a": "Cuando contratas por separado, sufres problemas de integración, caídas de tracking y dos proveedores culpándose entre sí. En Synqo entregamos el ecosistema completamente sincronizado: la web carga en 0.8s, los formularios conectan directo a la línea oficial de WhatsApp (WABA) y el CRM con IA gestiona los leads desde el primer día."
+        "q": "¿Qué queda a mi nombre?",
+        "a": "Tu contenido, tus textos, tu dominio y tus bases de datos son tuyos. El software del CRM y su infraestructura de IA son de Synqo y se usan bajo licencia mensual."
       },
       {
-        "q": "¿Puedo contratar únicamente el Software CRM si ya tengo una página web?",
-        "a": "Sí. Nuestros planes de Synqo AI Agents & CRM están pensados precisamente para empresas que ya cuentan con presencia digital o canales activos de tráfico y necesitan ordenar su proceso comercial, asignar asesores y automatizar respuestas 24/7 con Inteligencia Artificial."
+        "q": "¿Hay permanencia?",
+        "a": "La página web sola no tiene permanencia. Los planes de CRM tienen un mínimo de 6 meses. Para cancelar un servicio mensual se avisa por escrito con 30 días."
       },
       {
-        "q": "¿Cómo funciona la conexión con WhatsApp y qué requisitos tiene?",
-        "a": "Trabajamos con la API oficial de WhatsApp (WABA), lo que garantiza estabilidad institucional, cero riesgos de baneo y soporte multiusuario simultáneo. Solo requieres una línea telefónica desvinculada de la app móvil y tu cuenta de Facebook Business Manager verificada."
+        "q": "¿Qué necesito para conectar WhatsApp?",
+        "a": "Un Facebook Business Manager verificado y una línea nueva o desvinculada de la app móvil de WhatsApp. Meta cobra sus conversaciones aparte, directamente a tu tarjeta."
       },
       {
-        "q": "¿El chatbot de IA suena robótico como los menús de 'marque 1'?",
-        "a": "No. Descartamos los árboles rígidos de decisiones. Implementamos modelos avanzados de lenguaje entrenados específicamente con la base de conocimiento, catálogo, políticas y tono de tu empresa, interactuando con empatía y fluidez humana."
+        "q": "¿Qué pasa si se agota la capacidad de IA del mes?",
+        "a": "El asistente no deja de responder: sigue atendiendo y el excedente se te cobra el mes siguiente, hasta un tope. Si se alcanza, el chat pasa a una persona de tu equipo."
       },
       {
-        "q": "¿Qué pasa si se consumen los tokens de IA de mi plan en un mes de alto tráfico?",
-        "a": "Tu sistema nunca colapsa. Para evitar sobrecostos sorpresa, al alcanzar el 100% de la capacidad de tu plan, la IA se silencia de forma preventiva y las nuevas conversaciones pasan al tablero Kanban para que tu equipo las atienda manualmente, o puedes activar una recarga adicional en minutos."
-      },
-      {
-        "q": "¿En cuánto tiempo se entrega el desarrollo o la implementación del CRM?",
-        "a": "Un despliegue de Landing Page se entrega entre 10 y 15 días hábiles. La puesta en marcha del Software CRM + IA toma de 7 a 12 días hábiles (Starter/Pro) o ~20 días para soluciones Enterprise. En Synqo Core avanzamos por fases para que tengas resultados tangibles desde el inicio."
+        "q": "¿Ya tengo página. Puedo contratar solo el CRM?",
+        "a": "Sí. El CRM se puede contratar por separado."
       }
     ]
   },
   "contact": {
-    "eyebrow": "DA EL SIGUIENTE PASO",
-    "h2": "Diseñemos la solución ideal para tu empresa.",
-    "subtitle": "Cuéntanos sobre tu negocio, tus canales actuales y si buscas una Landing Page veloz, nuestro Software CRM con IA o el sistema integral.",
-    "whatsappNumber": "573122272728",
-    "fields": {
-      "name": "Nombre / Empresa",
-      "namePlaceholder": "Ej. Dr. Andrés Gómez / Clínica Dental Sonreír",
-      "contact": "WhatsApp o Correo",
-      "contactPlaceholder": "Ej. +57 310 000 0000 o andres@empresa.com",
-      "serviceInterest": "Servicio de interés",
-      "details": "¿A qué se dedica tu empresa y qué te gustaría optimizar?",
-      "detailsPlaceholder": "Ej. Tenemos una clínica dental con 3 asesores. Nos interesa el Combo Pro Growth para mejorar la web y automatizar la calificación de leads en WhatsApp."
-    },
-    "serviceOptions": [
-      "Synqo Core: Combo Todo Incluido (Web + CRM con IA)",
-      "Synqo AI Agents & CRM (High Ticket)",
-      "Synqo Web / Landing Page a Medida",
-      "Asesoría para Solución Personalizada"
+    "title": "Agendemos una reunión",
+    "text": "Cinco pasos y se abre WhatsApp con tu mensaje listo.",
+    "whatsapp": "573122272728",
+    "needs": [
+      "Una página web",
+      "Atender WhatsApp con un CRM",
+      "Las dos cosas",
+      "Todavía no lo sé"
     ],
-    "submitLabel": "Solicitar Diagnóstico Sin Costo",
-    "success": {
-      "title": "¡Información enviada con éxito!",
-      "subtitle": "Hemos generado el brief de tu proyecto y se abrió la conversación en WhatsApp para coordinar directamente la solución idónea para tu negocio.",
-      "whatsappBtnLabel": "Continuar en WhatsApp"
-    }
-  },
-  "footer": {
-    "brand": {
-      "name": "synqo.dev",
-      "prefix": "syn",
-      "accent": "q",
-      "suffix": "o.dev",
-      "logo": "/branding/logo-512w.png",
-      "logoWebp": "/branding/logo.webp",
-      "isotipo": "/branding/isotipo-256w.png",
-      "isotipoWebp": "/branding/isotipo.webp"
-    },
-    "tagline": "Syncing code, traffic and sales.",
-    "copyright": "© Todos los derechos reservados. Desarrollo Web de Alto Rendimiento & Sistemas con IA.",
-    "links": [
-      { "label": "La Empresa", "href": "#empresa" },
-      { "label": "Cómo funciona", "href": "#como-funciona" },
-      { "label": "Soluciones", "href": "#servicios" },
-      { "label": "FAQ", "href": "#faq" },
-      { "label": "Diagnóstico", "href": "#diagnostico" }
+    "slots": [
+      "Mañana (8 a 12)",
+      "Tarde (2 a 6)",
+      "Noche (6 a 8)",
+      "Me da igual"
     ]
   }
 }

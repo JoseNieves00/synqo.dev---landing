@@ -1,0 +1,20 @@
+---
+import { getCollection } from 'astro:content';
+import site from '../data/siteContent.json';
+// Solo aparece cuando hay al menos un proyecto publicado y autorizado.
+const proyectos = (await getCollection('proyectos', (p) => p.data.publicado && p.data.autorizado)).sort((a, b) => a.data.orden - b.data.orden);
+---
+{proyectos.length > 0 && (
+  <section id="proyectos" class="section wrap">
+    <h2>{site.projects.title}</h2>
+    <div class="projects">
+      {proyectos.map(({ data }) => (
+        <article>
+          {data.imagen && <img src={data.imagen} alt={`Captura de ${data.nombre}`} loading="lazy" />}
+          <h3>{data.enlace ? <a href={data.enlace} target="_blank" rel="noopener noreferrer">{data.nombre}</a> : data.nombre}</h3>
+          <p>{data.resumen}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+)}

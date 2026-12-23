@@ -1,0 +1,14 @@
+{
+  "nombre": "Synqo CRM",
+  "resumen": "Un asistente de IA atiende tu WhatsApp con la información de tu negocio y tu equipo ve cada cliente y en qué etapa va.",
+  "incluye": [
+    "Asistente que responde con tu catálogo, instrucciones y políticas",
+    "API oficial de WhatsApp Business",
+    "Bandeja compartida y lista de clientes por etapa",
+    "Funcionando en 7 a 20 días hábiles"
+  ],
+  "orden": 2,
+  "publicado": true,
+  "situacion": "WhatsApp te está quitando el día",
+  "ilustracion": "chat"
+}

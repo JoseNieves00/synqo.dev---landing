@@ -1,55 +1,14 @@
 ---
-import siteContent from '../data/siteContent.json';
-const { footer, nav } = siteContent;
+import site from '../data/siteContent.json';
+const { brand, nav } = site;
 ---
-
-<footer class="border-t border-white/[0.08] bg-[#060913] pt-14 pb-12 relative overflow-hidden">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    
-    <div class="flex flex-col md:flex-row items-center justify-between gap-8 pb-10 border-b border-white/[0.06]">
-      
-      <!-- Logo & Tagline -->
-      <div class="flex flex-col items-center md:items-start gap-2">
-        <a href="#" class="flex items-center group">
-          <img 
-            src={footer.brand.logoWebp || footer.brand.logo} 
-            alt={footer.brand.name} 
-            class="h-8 sm:h-9 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
-            width="130"
-            height="42"
-            loading="lazy"
-          />
-        </a>
-        <p class="text-xs sm:text-sm text-slate-400 font-mono-code">
-          {footer.tagline}
-        </p>
-      </div>
-
-      <!-- Quick Nav Links -->
-      <div class="flex flex-wrap items-center justify-center gap-6 text-xs sm:text-sm text-slate-400">
-        {footer.links.map((link) => (
-          <a href={link.href} class="hover:text-[#00F0FF] transition-colors">
-            {link.label}
-          </a>
-        ))}
-      </div>
-
-      <!-- Status Indicator -->
-      <div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#0a1224] border border-[#10B981]/20 text-[11px] font-mono-code text-slate-300">
-        <span class="w-2 h-2 rounded-full bg-[#10B981] shadow-[0_0_8px_#10B981]"></span>
-        <span>{nav.statusBadge}</span>
-      </div>
-
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <img src={brand.logo} alt="Synqo" loading="lazy" />
+      <p>{brand.tagline}</p>
     </div>
-
-    <!-- Bottom Copyright -->
-    <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
-      <p>{footer.copyright}</p>
-      <div>
-        <span class="text-[#00F0FF]">synqo.dev</span>
-      </div>
-    </div>
-
+    <nav aria-label="Pie de página">{nav.map((l) => <a href={l.href}>{l.label}</a>)}</nav>
+    <p>© {new Date().getFullYear()} Synqo</p>
   </div>
 </footer>
-

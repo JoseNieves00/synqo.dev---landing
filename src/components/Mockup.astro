@@ -1,0 +1,23 @@
+---
+// Ilustraciones animadas; el contenido es de ejemplo.
+const { tipo } = Astro.props;
+---
+{tipo === 'web' && (
+  <div class="mock mock-web" aria-hidden="true">
+    <div class="bar"><i></i><i></i><i></i><span>tunegocio.com</span></div>
+    <div class="page">
+      <b class="m1 title"></b><b class="m2 line"></b><b class="m3 cta">Escríbenos</b>
+      <b class="m4 photo">
+        <svg viewBox="0 0 120 70" preserveAspectRatio="xMidYMax slice"><circle cx="92" cy="18" r="9" fill="#F8FAFC"/><path d="M0 70L38 28l24 26 18-16 40 32z" fill="#090A0F" opacity=".55"/></svg>
+      </b>
+    </div>
+  </div>
+)}
+{tipo === 'chat' && (
+  <div class="mock mock-chat" aria-hidden="true">
+    <p class="msg in c1">Hola, ¿tienen cita el jueves?</p>
+    <p class="msg out c2">¡Sí! A las 11:00 o 4:30. ¿Cuál prefieres?</p>
+    <p class="msg in c3">A las 11 👍</p>
+    <p class="lead-card c4"><span>✓</span> Cliente nuevo en tu lista</p>
+  </div>
+)}

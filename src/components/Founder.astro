@@ -1,0 +1,19 @@
+---
+import site from '../data/siteContent.json';
+const { founder } = site;
+---
+<section id="detras" class="section wrap">
+  <h2>{founder.title}</h2>
+  <div class="founder">
+    {founder.photo
+      ? <img class="portrait" src={founder.photo} alt={founder.name} width="760" height="760" loading="lazy" />
+      : <div class="portrait" aria-hidden="true">JN</div>}
+    <div>
+      <p class="name">{founder.name}</p>
+      <p class="role">{founder.role}</p>
+      <p class="lead">{founder.text}</p>
+      <p class="where">{founder.location}</p>
+      <a class="link" href={founder.github} target="_blank" rel="noopener noreferrer">Ver GitHub</a>
+    </div>
+  </div>
+</section>

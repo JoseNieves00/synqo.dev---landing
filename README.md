@@ -14,30 +14,13 @@
 
 ---
 
-## 📂 Edición de Textos y Contenidos
+## 📂 Edición de contenidos
 
-Todos los textos, enlaces, métricas, FAQs y datos de contacto se editan en un solo archivo:
+- Textos, preguntas, fundador y WhatsApp: `src/data/siteContent.json` (la foto va en `founder.photo`, ej. `/jose.webp`, con el archivo en `public/`).
+- Productos: `src/content/productos/`. Proyectos: `src/content/proyectos/`.
+- Para crear uno nuevo: `npm run nuevo`.
 
-```text
-src/data/siteContent.json
-```
-
-Modificar un titular, un servicio o el número de WhatsApp no requiere tocar componentes ni código de maquetación.
-
----
-
-## 🧱 Estructura de Secciones
-
-1. **Header / Navbar**: Logo oficial, estado `STATUS: 24/7 ACTIVE` y menú móvil.
-2. **Hero**: Punchline comercial (`Tu mejor vendedor opera en la web 24/7.`) y métricas técnicas.
-3. **Sobre Synqo**: Filosofía de ingeniería (concepto *Sync*, código limpio y propiedad de activos).
-4. **Comparativa**: El modelo tradicional vs. el estándar Synqo.
-5. **Demo Interactiva**: Demostración en 3 pasos (Impacto Web ➔ Conversación IA ➔ Control en CRM).
-6. **Catálogo de Soluciones**: Selector por pestañas (Synqo Core, AI Agents & CRM, Web y Módulos).
-7. **Mercados Clave**: Casos de uso e industrias con alta tracción.
-8. **FAQ**: Preguntas frecuentes técnicas y comerciales.
-9. **Cierre / Contacto**: Formulario con derivación automática prellenada a WhatsApp.
-10. **Footer**: Identidad institucional y créditos.
+Un proyecto solo se muestra si tiene `publicado` y `autorizado` en `true`.
 
 ---
 

@@ -9,8 +9,8 @@ interface Props {
 }
 
 const {
-  title = "synqo.dev | Desarrollo Web de Alto Rendimiento & Sistemas con IA",
-  description = "Desarrollo web de alto rendimiento potenciado con IA: convertimos visitantes en clientes mientras tú te enfocas en operar tu negocio.",
+  title = "Synqo | Páginas web y CRM para que tu negocio venda",
+  description = "Synqo ayuda a empresas a vender: páginas web que generan confianza y un CRM que hace sencilla la atención por WhatsApp.",
   canonical = "https://synqo.dev/",
   ogImage = "https://synqo.dev/og-image.png"
 } = Astro.props;
@@ -30,7 +30,8 @@ const schemaOrg = {
       "logo": "https://synqo.dev/branding/logo.png",
       "image": "https://synqo.dev/og-image.png",
       "slogan": "Syncing code, traffic and sales.",
-      "description": "Estudio de ingeniería de software especializado en desarrollo web de alto rendimiento y software CRM con agentes de Inteligencia Artificial.",
+      "description": "Empresa que ayuda a otras empresas a vender con páginas web y un CRM con Inteligencia Artificial.",
+      "founder": { "@type": "Person", "name": "Jose Nieves", "jobTitle": "CEO y desarrollador principal" },
       "sameAs": [
         "https://synqo.dev"
       ]
@@ -64,7 +65,7 @@ const schemaOrg = {
 ---
 
 <!doctype html>
-<html lang="es" class="scroll-smooth bg-[#060913]">
+<html lang="es" class="scroll-smooth bg-[#090A0F]">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -95,7 +96,7 @@ const schemaOrg = {
     <meta property="og:image" content={fullOgImageUrl} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="synqo.dev - Desarrollo Web de Alto Rendimiento & Sistemas con IA" />
+    <meta property="og:image:alt" content="Synqo: páginas web y CRM" />
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image" />
@@ -103,23 +104,17 @@ const schemaOrg = {
     <meta property="twitter:title" content={title} />
     <meta property="twitter:description" content={description} />
     <meta property="twitter:image" content={fullOgImageUrl} />
-    <meta property="twitter:image:alt" content="synqo.dev - Desarrollo Web de Alto Rendimiento & Sistemas con IA" />
+    <meta property="twitter:image:alt" content="Synqo: páginas web y CRM" />
 
     <!-- Preconnect to Google Fonts for lightning fast font loading -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet" />
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json" set:html={JSON.stringify(schemaOrg)} />
   </head>
-  <body class="min-h-screen bg-[#060913] text-slate-100 antialiased selection:bg-[#0052FF] selection:text-white relative">
-    <!-- Subtle top glow -->
-    <div class="pointer-events-none fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[450px] bg-radial-gradient -z-10 opacity-70"></div>
-    
-    <!-- Background cyber grid overlay -->
-    <div class="pointer-events-none fixed inset-0 bg-grid-pattern opacity-60 -z-20"></div>
-
+  <body class="min-h-screen bg-[#090A0F] antialiased">
     <slot />
   </body>
 </html>

@@ -7,6 +7,10 @@ const { contact } = site;
     <div>
       <h2>{contact.title}</h2>
       <p class="lead">{contact.text}</p>
+      <a class="btn-whatsapp" href={`https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(contact.directMessage)}`} target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.700z" /></svg>
+        {contact.direct}
+      </a>
     </div>
 
     <form id="lead-form" data-whatsapp={contact.whatsapp} novalidate>

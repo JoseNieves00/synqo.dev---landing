@@ -145,6 +145,9 @@ input[type='radio'] { accent-color: var(--cobalt); }
 @keyframes caption { 0% { opacity: 0; transform: translateY(8px); } 2%, 23% { opacity: 1; transform: none; } 25%, 100% { opacity: 0; } }
 
 /* Botones */
+.btn-whatsapp { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 3rem; padding: 0.6rem 1.4rem; border-radius: 999px; border: 1px solid #25D366; font-weight: 600; }
+.btn-whatsapp:hover { background: rgba(37, 211, 102, 0.12); }
+.btn-whatsapp svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: #25D366; stroke-width: 2; stroke-linejoin: round; }
 .btn { white-space: nowrap; text-align: center; }
 @media (max-width: 420px) { .top-cta { padding-inline: 0.8rem; font-size: 0.82rem; } .logo img { height: 1.9rem; } }
 .btn-big { min-height: 3.5rem; padding-inline: 2.25rem; font-size: 1.1rem; }

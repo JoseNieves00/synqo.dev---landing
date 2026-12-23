@@ -9,13 +9,13 @@ interface Props {
 }
 
 const {
-  title = "Synqo | Páginas web y CRM para que tu negocio venda",
+  title = "Synqo | Hacemos crecer tu negocio: web y CRM",
   description = "Synqo ayuda a empresas a vender: páginas web que generan confianza y un CRM que hace sencilla la atención por WhatsApp.",
-  canonical = "https://synqo.dev/",
-  ogImage = "https://synqo.dev/og-image.png"
+  canonical = "https://www.synqo.dev/",
+  ogImage = "https://www.synqo.dev/og-image.png"
 } = Astro.props;
 
-const siteUrl = "https://synqo.dev";
+const siteUrl = "https://www.synqo.dev";
 const fullOgImageUrl = ogImage.startsWith("http") ? ogImage : `${siteUrl}${ogImage}`;
 
 const schemaOrg = {
@@ -23,39 +23,41 @@ const schemaOrg = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://synqo.dev/#organization",
+      "@id": "https://www.synqo.dev/#organization",
       "name": "Synqo",
       "legalName": "Synqo Dev",
-      "url": "https://synqo.dev",
-      "logo": "https://synqo.dev/branding/logo.png",
-      "image": "https://synqo.dev/og-image.png",
+      "url": "https://www.synqo.dev",
+      "logo": "https://www.synqo.dev/branding/logo.png",
+      "image": "https://www.synqo.dev/og-image.png",
       "slogan": "Syncing code, traffic and sales.",
       "description": "Empresa que ayuda a otras empresas a vender con páginas web y un CRM con Inteligencia Artificial.",
-      "founder": { "@type": "Person", "name": "Jose Nieves", "jobTitle": "CEO y desarrollador principal" },
-      "sameAs": [
-        "https://synqo.dev"
-      ]
+      "founder": { "@type": "Person", "name": "Jose Nieves", "jobTitle": "CEO y desarrollador principal", "sameAs": ["https://github.com/JoseNieves00"] },
+      "areaServed": { "@type": "Country", "name": "Colombia" },
+      "address": { "@type": "PostalAddress", "addressLocality": "Valledupar", "addressRegion": "Cesar", "addressCountry": "CO" },
+      "contactPoint": { "@type": "ContactPoint", "contactType": "sales", "telephone": "+573122272728", "availableLanguage": "es" },
+      "knowsAbout": ["Desarrollo de páginas web", "CRM", "Atención por WhatsApp con inteligencia artificial"]
     },
     {
       "@type": "WebSite",
-      "@id": "https://synqo.dev/#website",
-      "url": "https://synqo.dev",
-      "name": "synqo.dev",
+      "@id": "https://www.synqo.dev/#website",
+      "url": "https://www.synqo.dev",
+      "name": "Synqo",
+      "alternateName": "synqo.dev",
       "publisher": {
-        "@id": "https://synqo.dev/#organization"
+        "@id": "https://www.synqo.dev/#organization"
       },
       "inLanguage": "es"
     },
     {
       "@type": "WebPage",
-      "@id": "https://synqo.dev/#webpage",
-      "url": "https://synqo.dev/",
+      "@id": "https://www.synqo.dev/#webpage",
+      "url": "https://www.synqo.dev/",
       "name": title,
       "isPartOf": {
-        "@id": "https://synqo.dev/#website"
+        "@id": "https://www.synqo.dev/#website"
       },
       "about": {
-        "@id": "https://synqo.dev/#organization"
+        "@id": "https://www.synqo.dev/#organization"
       },
       "description": description,
       "inLanguage": "es"

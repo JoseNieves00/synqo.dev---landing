@@ -5,9 +5,18 @@ const { founder } = site;
 <section id="detras" class="section wrap">
   <h2>{founder.title}</h2>
   <div class="founder">
-    {founder.photo
-      ? <img class="portrait" src={founder.photo} alt={founder.name} width="760" height="760" loading="lazy" />
-      : <div class="portrait" aria-hidden="true">JN</div>}
+    <div class="orbit-photo">
+      {founder.photo
+        ? <img class="portrait" src={founder.photo} alt={founder.name} width="760" height="760" loading="lazy" />
+        : <div class="portrait" aria-hidden="true">JN</div>}
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <circle class="track" cx="100" cy="100" r="97" />
+        <g class="orbit">
+          <path class="trail" d="M44.4 20.5 A97 97 0 0 1 100 3" />
+          <circle class="head" cx="100" cy="3" r="2.5" />
+        </g>
+      </svg>
+    </div>
     <div>
       <p class="name">{founder.name}</p>
       <p class="role">{founder.role}</p>

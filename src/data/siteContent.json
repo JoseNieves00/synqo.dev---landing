@@ -125,6 +125,8 @@
     "title": "Agendemos una reunión",
     "text": "Cinco pasos y se abre WhatsApp con tu mensaje listo.",
     "whatsapp": "573122272728",
+    "direct": "Escribir por WhatsApp",
+    "directMessage": "Hola Synqo, quiero más información.",
     "needs": [
       "Una página web",
       "Atender WhatsApp con un CRM",

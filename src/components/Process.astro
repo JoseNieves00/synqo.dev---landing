@@ -1,0 +1,16 @@
+---
+import site from '../data/siteContent.json';
+const { process } = site;
+---
+<section class="band">
+  <div class="wrap">
+    <h2>{process.title}</h2>
+    <ol class="steps">
+      {process.steps.map((s, i) => (
+        <li style={`--i:${i}`}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d={s.icon} /></svg>
+          <h3>{s.title}</h3><p>{s.text}</p></li>
+      ))}
+    </ol>
+  </div>
+</section>

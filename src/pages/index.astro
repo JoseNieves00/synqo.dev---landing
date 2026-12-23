@@ -2,28 +2,28 @@
 import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
 import Hero from '../components/Hero.astro';
-import AboutCompany from '../components/AboutCompany.astro';
-import Comparison from '../components/Comparison.astro';
-import InteractiveDemo from '../components/InteractiveDemo.astro';
+import About from '../components/About.astro';
 import Services from '../components/Services.astro';
-import Niches from '../components/Niches.astro';
+import Projects from '../components/Projects.astro';
+import Process from '../components/Process.astro';
+import Founder from '../components/Founder.astro';
 import Faq from '../components/Faq.astro';
 import ContactForm from '../components/ContactForm.astro';
 import Footer from '../components/Footer.astro';
-import siteContent from '../data/siteContent.json';
+import site from '../data/siteContent.json';
 
-const { meta } = siteContent;
+const { meta } = site;
 ---
 
 <Layout title={meta.title} description={meta.description} canonical={meta.canonical} ogImage={meta.ogImage}>
   <Navbar />
   <main>
     <Hero />
-    <AboutCompany />
-    <Comparison />
-    <InteractiveDemo />
+    <About />
     <Services />
-    <Niches />
+    <Projects />
+    <Process />
+    <Founder />
     <Faq />
     <ContactForm />
   </main>

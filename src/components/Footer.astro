@@ -9,7 +9,8 @@ const { brand, nav } = site;
       <p>{brand.tagline}</p>
       <p>Valledupar, Cesar, Colombia</p>
     </div>
-    <nav aria-label="Pie de página">{nav.map((l) => <a href={l.href}>{l.label}</a>)}</nav>
+    <nav aria-label="Pie de página">{nav.map((l) => <a href={l.href}>{l.label}</a>)}
+      <a href={brand.instagram} target="_blank" rel="noopener noreferrer">Instagram</a></nav>
     <p>© {new Date().getFullYear()} Synqo</p>
   </div>
 </footer>

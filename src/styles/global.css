@@ -40,9 +40,7 @@ article p, .steps p, .faq p { color: var(--steel); }
 .logo img, .foot img { height: 2.25rem; width: auto; }
 .top-nav { display: none; gap: 2rem; font-size: 0.95rem; color: var(--steel); }
 .top-nav a:hover, .foot a:hover { color: var(--chalk); }
-.menu summary { cursor: pointer; padding: 0.5rem 0.9rem; border: 1px solid var(--line); border-radius: 999px; list-style: none; }
-.menu nav { position: absolute; inset: 4.5rem 0 auto 0; display: grid; gap: 1.1rem; padding: 1.5rem 1.25rem; background: var(--obsidian); border-bottom: 1px solid var(--line); }
-@media (min-width: 900px) { .top-nav { display: flex; } .menu { display: none; } }
+@media (min-width: 900px) { .top-nav { display: flex; } }
 
 .hero { display: grid; grid-template-columns: minmax(0, 1fr); gap: 3rem; align-items: center; padding-block: clamp(3rem, 8vw, 6rem); }
 @media (min-width: 900px) { .hero { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); } }
@@ -96,7 +94,7 @@ article p, .steps p, .faq p { color: var(--steel); }
 .founder { display: flex; flex-wrap: wrap; gap: 2.5rem; align-items: center; margin-top: 2rem; }
 .founder > div:last-child { flex: 1 1 18rem; }
 .where { color: var(--steel); margin-bottom: 0.5rem; }
-.portrait { width: 16rem; height: 16rem; border-radius: 50%; object-fit: cover; display: grid; place-items: center; font: 700 3rem Sora, sans-serif; background: var(--slate); border: 3px solid var(--cobalt); }
+.portrait { width: 16rem; height: 16rem; border-radius: 50%; object-fit: cover; display: grid; place-items: center; font: 700 3rem Sora, sans-serif; background: var(--slate); border: 1px solid var(--line); }
 .name { font-size: 1.6rem; }
 .role { color: var(--cyan); margin-bottom: 1rem; }
 
@@ -116,6 +114,7 @@ legend { font-size: 1.35rem; margin-bottom: 1.25rem; }
 fieldset label { display: grid; gap: 0.4rem; margin-bottom: 0.9rem; font-weight: 500; }
 fieldset label.choice { display: flex; align-items: center; gap: 0.75rem; border: 1px solid var(--line); border-radius: 0.75rem; padding: 0.8rem 1rem; cursor: pointer; }
 .choice:has(input:checked) { border-color: var(--cyan); }
+input::placeholder, textarea::placeholder { color: #64748b; }
 input:not([type='radio']), textarea { width: 100%; background: var(--slate); border: 1px solid var(--line); border-radius: 0.75rem; padding: 0.8rem 1rem; color: var(--chalk); font-size: 1rem; }
 input[type='radio'] { accent-color: var(--cobalt); }
 .preview { white-space: pre-line; overflow-wrap: anywhere; color: #cbd5e1; }
@@ -206,4 +205,19 @@ input[type='radio'] { accent-color: var(--cobalt); }
   .captions li:nth-child(2) { opacity: 1; }
   html { scroll-behavior: auto; }
   .orbit { animation: none; }
+}
+
+/* El anillo del ciclo, alrededor de la foto */
+.orbit-photo { position: relative; flex: none; padding: 0.9rem; }
+.orbit-photo > svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke-linecap: round; }
+.orbit-photo .orbit { transform-origin: 100px 100px; }
+
+/* Luz en órbita por el borde de las ilustraciones y el formulario */
+@property --angle { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.mock, form { position: relative; }
+.mock::after, form::after { content: ''; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; pointer-events: none; background: conic-gradient(from var(--angle), transparent 0 72%, rgba(0, 82, 255, 0.7) 86%, var(--cyan) 94%, transparent); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); animation: border-orbit 8s linear infinite; }
+@keyframes border-orbit { to { --angle: 360deg; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .mock::after, form::after { display: none; }
 }

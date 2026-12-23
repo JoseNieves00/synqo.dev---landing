@@ -9,16 +9,5 @@ const { brand, nav, cta } = site;
       {nav.map((l) => <a href={l.href}>{l.label}</a>)}
     </nav>
     <a class="btn btn-small btn-pulse top-cta" href="#contacto">{cta}</a>
-    <details class="menu">
-      <summary>Menú</summary>
-      <nav aria-label="Móvil">
-        {nav.map((l) => <a href={l.href}>{l.label}</a>)}
-        <a href="#contacto">{cta}</a>
-      </nav>
-    </details>
   </div>
 </header>
-<script>
-  const menu = document.querySelector<HTMLDetailsElement>('.menu');
-  menu?.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => (menu.open = false)));
-</script>

@@ -20,12 +20,13 @@ const { contact } = site;
 
       <fieldset data-step>
         <legend>¿Cómo te llamas?</legend>
-        <label>Nombre<input name="nombre" autocomplete="name" required /></label>
+        <label>Nombre<input name="nombre" autocomplete="name" placeholder="Ej. Andrés Gómez" required /></label>
       </fieldset>
 
       <fieldset data-step hidden>
         <legend>¿Cuál es tu negocio?</legend>
-        <label>Nombre del negocio y a qué se dedica<textarea name="negocio" rows="3" required></textarea></label>
+        <label>Nombre del negocio<input name="negocio" autocomplete="organization" placeholder="Ej. Clínica Dental Sonreír" required /></label>
+        <label>¿A qué se dedica?<textarea name="actividad" rows="3" placeholder="Ej. Ortodoncia y limpieza dental en Valledupar. Atendemos con cita." required></textarea></label>
       </fieldset>
 
       <fieldset data-step hidden>
@@ -81,6 +82,7 @@ const { contact } = site;
     return [
       `Hola Synqo, soy ${value('nombre')}.`,
       `Mi negocio: ${value('negocio')}`,
+      `A qué se dedica: ${value('actividad')}`,
       `Necesito: ${preset || value('necesidad')}`,
       `Mejor jornada para reunirnos: ${value('jornada')}`,
     ].join('\n');

@@ -1,6 +1,7 @@
 ---
 import site from '../data/siteContent.json';
 const { contact } = site;
+const { preset = '' } = Astro.props;
 ---
 <section id="contacto" class="band">
   <div class="wrap split">
@@ -13,7 +14,7 @@ const { contact } = site;
       </a>
     </div>
 
-    <form id="lead-form" data-whatsapp={contact.whatsapp} novalidate>
+    <form id="lead-form" data-whatsapp={contact.whatsapp} data-preset={preset} novalidate>
       <p class="progress" aria-live="polite"><span id="step-label">Paso 1 de 5</span><progress id="step-bar" max="5" value="1"></progress></p>
 
       <p id="chosen" class="chosen" hidden>Te interesa <strong></strong> <button type="button">Cambiar</button></p>
@@ -110,9 +111,10 @@ const { contact } = site;
     show(0);
   };
   document.querySelectorAll<HTMLAnchorElement>('a[href="#contacto"]').forEach((a) =>
-    a.addEventListener('click', () => choose(a.dataset.need ?? '')),
+    a.addEventListener('click', () => choose(a.dataset.need ?? form.dataset.preset ?? '')),
   );
   $('chosen').querySelector('button')!.addEventListener('click', () => choose(''));
+  if (form.dataset.preset) choose(form.dataset.preset);
 
   const valid = () => {
     const fields = Array.from(flow()[current].querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('input, textarea'));

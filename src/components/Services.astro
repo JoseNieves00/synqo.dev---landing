@@ -18,6 +18,7 @@ const productos = (await getCollection('productos', (p) => p.data.publicado)).so
         <ul>{data.incluye.map((i) => <li>{i}</li>)}</ul>
         {data.precioDesde && <p class="price">Desde {data.precioDesde}</p>}
         <a class="btn" href="#contacto" data-need={data.nombre}>{services.button} {data.nombre}</a>
+        {data.pagina && <a class="link more" href={data.pagina}>Conocer más sobre {data.nombre}</a>}
       </article>
     ))}
   </div>

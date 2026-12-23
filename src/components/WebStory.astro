@@ -1,0 +1,64 @@
+---
+// Escenas ilustrativas de la página de diseño web
+import AutoSwitch from './AutoSwitch.astro';
+const preguntas = ['¿Dónde quedan?', '¿Qué precio tiene?', '¿Abren el sábado?', '¿Hacen domicilios?'];
+const respuestas = [
+  { t: 'Dónde estás', d: 'M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.800 7 12 7 12zM12 11.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z' },
+  { t: 'Qué ofreces', d: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z' },
+  { t: 'Tu horario', d: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3.500 2' },
+  { t: 'Cómo pedir', d: 'M4 20l1.3-4A8 8 0 1 1 8 18.700z' },
+];
+---
+<section class="band">
+  <div class="wrap compare">
+    <h2>Tienes redes, pero no una página propia</h2>
+    <p class="lead">Toca y compara lo que vive quien quiere comprarte.</p>
+    <input type="radio" name="vista" id="v-antes" class="sr" checked />
+    <input type="radio" name="vista" id="v-despues" class="sr" />
+    <div class="switch">
+      <label for="v-antes">Solo con redes</label>
+      <label for="v-despues">Con tu página</label>
+    </div>
+
+    <div class="scene scene-antes" role="img" aria-label="Con solo redes, las preguntas de tus clientes quedan sueltas y sin responder">
+      <div class="posts"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      {preguntas.map((p, i) => <span class="doubt" style={`--i:${i}`}>{p}</span>)}
+    </div>
+
+    <div class="scene scene-despues" role="img" aria-label="Con tu página, cada respuesta está ordenada en un solo lugar">
+      {respuestas.map((r, i) => (
+        <div class="answer" style={`--i:${i}`}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d={r.d} /></svg>
+          <b>{r.t}</b>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section wrap">
+  <h2>Así llega un cliente hasta ti</h2>
+  <ol class="journey">
+    <li style="--i:0">
+      <div class="stage" aria-hidden="true">
+        <p class="search"><span>tu negocio en Valledupar</span></p>
+      </div>
+      <h3>Te busca</h3>
+    </li>
+    <li style="--i:1">
+      <div class="stage" aria-hidden="true">
+        <div class="tiny"><b></b><b></b><b></b><em>Escríbenos</em></div>
+      </div>
+      <h3>Entra a tu página</h3>
+    </li>
+    <li style="--i:2">
+      <div class="stage" aria-hidden="true">
+        <p class="bubble">Hola, vi su página. ¿Me dan información?</p>
+      </div>
+      <h3>Te escribe</h3>
+    </li>
+  </ol>
+  <p class="note">Ilustración de ejemplo. La posición en Google no se puede garantizar.</p>
+</section>
+
+<AutoSwitch />

@@ -9,7 +9,9 @@ const { brand, nav } = site;
       <p>{brand.tagline}</p>
       <p>Valledupar, Cesar, Colombia</p>
     </div>
-    <nav aria-label="Pie de página">{nav.map((l) => <a href={l.href}>{l.label}</a>)}
+    <nav aria-label="Pie de página">{nav.map((l) => <a href={`/${l.href}`}>{l.label}</a>)}
+      <a href="/paginas-web-valledupar">Páginas web en Valledupar</a>
+      <a href="/crm-whatsapp">CRM para WhatsApp</a>
       <a href={brand.instagram} target="_blank" rel="noopener noreferrer">Instagram</a></nav>
     <p>© {new Date().getFullYear()} Synqo</p>
   </div>
